@@ -1,0 +1,9 @@
+{
+  "name": "GameDev",
+  "version": "1.0.0",
+  "description": "Режим геймдев-наставника: итеративная разработка своего 3D-движка и игры (GLES/Vulkan), команда /gamedev-plan",
+  "author": "Dimobox",
+  "source": "https://github.com/Dimobox-official/dimobox-mod-gamedev",
+  "license": "MIT",
+  "entrypoint": "src/GameDev.psm1"
+}
